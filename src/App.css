@@ -1,0 +1,32 @@
+h1{
+  font-size: 66px;
+}
+
+p{
+  font-size: 26px;
+  opacity: 75%;
+}
+
+button{
+  height: 65px;
+  width: 150px;
+  font-size: 26px;
+  background-color: black;
+  color: white;
+  border-radius: 8px;
+}
+
+.page{
+  display: flex;
+  padding: 100px;
+  color: black;
+}
+
+.section{
+  display: flex;
+  flex-direction: column;
+}
+
+.rowtitle{
+  padding: 100px;
+}
